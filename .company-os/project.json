@@ -1,0 +1,27 @@
+{
+  "apiVersion": "company-os/v1",
+  "kind": "ProjectProfile",
+  "projectId": "marketplace-plugins-llm",
+  "repo": "StrategileCompany/marketplace-plugins-llm",
+  "stack": {
+    "database": null,
+    "frontend": null,
+    "backend": null
+  },
+  "hosting": {
+    "frontend": null,
+    "backend": null,
+    "database": null
+  },
+  "domains": [],
+  "stores": [],
+  "providers": [
+    "provider.github.strategilecompany"
+  ],
+  "publishedWith": {
+    "account": null,
+    "tool": "push na main; instalacao por /plugin marketplace add StrategileCompany/marketplace-plugins-llm"
+  },
+  "_nota": "Ficha do projeto. Repositorio publico: aqui so entra informacao que ja e publica, nunca cliente, receita, custo, conta ou acesso. null = nao se aplica ou ainda nao foi dito.",
+  "_medido": "2026-12-24: README: plugin dev-skills para o Claude Code, licenca MIT, sem servidor."
+}
